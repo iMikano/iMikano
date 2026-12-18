@@ -4,7 +4,7 @@ Hi guys, I'm **Mikano**, a developer from **Egypt**. Contact me if you have some
 
 - 🛠️ I’m currently working on Reverse Engineering, Checkers/Bruteforce, API Penetration Testing and Android/Windows Apps Bypasses.
 - 💬 Ask me about business only.
-- 📫 How to reach me: [mikanodev@gmail.com](mailto:mikanodev@gmail.com).
+- 📫 How to reach me: [mikanodev@gmail.com](mailto:mikanodev@gmail.com) or the Social Platforms down below.
 - 🌐 Website: https://sp1hub.online/
 
 ## 🧑‍💻 Languages
